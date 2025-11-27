@@ -1,0 +1,21 @@
+<div class="col-md-8 offset-md-8">
+  <h3>Deposit Amount into Customer Account</h3>
+  <form (ngSubmit)="onSubmit()">
+    
+    <div class="form-group">
+      <label>Enter Deposit Amount</label>
+      <input
+        type="number"
+        class="form-control"
+        placeholder="Enter Deposit Amount"
+        id="accountBalance"
+        [(ngModel)]="account.accountBalance"
+        name="accountBalance"
+      />
+     
+    </div>
+    <div style="margin-top: 10px">
+      <button type="submit" class="btn btn-primary">Deposit Amount</button>
+    </div>
+  </form>
+</div>
