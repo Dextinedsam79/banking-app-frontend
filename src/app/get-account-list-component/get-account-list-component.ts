@@ -61,4 +61,16 @@ export class GetAccountListComponent implements OnInit {
       },
     });
   }
+
+  viewAccount(accountNumber: number)
+   {
+    if (accountNumber === null || accountNumber === undefined) {
+      console.error('viewAccount called without a valid accountNumber', accountNumber);
+      alert('Cannot view: account number is missing.');
+      return;
+    }
+    console.log('Navigating to view-account for id', accountNumber);
+     this.router.navigate(['view-account', accountNumber]);
+   }
+
 }

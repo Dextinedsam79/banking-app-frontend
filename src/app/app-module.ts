@@ -10,6 +10,7 @@ import { GetAccountListComponent } from './get-account-list-component/get-accoun
 import { OpenAccountComponent } from './open-account-component/open-account-component';
 import { UpdateAccountComponent } from './update-account-component/update-account-component';
 import { WithdrawAccount } from './withdraw-account/withdraw-account';
+import { ViewAccountComponent } from './view-account-component/view-account-component';
 
 @NgModule({
   declarations: [
@@ -18,6 +19,7 @@ import { WithdrawAccount } from './withdraw-account/withdraw-account';
     OpenAccountComponent,
     UpdateAccountComponent,
     WithdrawAccount,
+    ViewAccountComponent,
   ],
   imports: [BrowserModule, AppRoutingModule, HttpClientModule, FormsModule, RouterModule],
   providers: [provideBrowserGlobalErrorListeners()],

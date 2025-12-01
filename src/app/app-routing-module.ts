@@ -4,6 +4,7 @@ import { GetAccountListComponent } from './get-account-list-component/get-accoun
 import { OpenAccountComponent } from './open-account-component/open-account-component';
 import { UpdateAccountComponent } from './update-account-component/update-account-component';
 import { WithdrawAccount } from './withdraw-account/withdraw-account';
+import { ViewAccountComponent } from './view-account-component/view-account-component';
 
 const routes: Routes = [
   { path: 'accounts', component: GetAccountListComponent },
@@ -11,6 +12,7 @@ const routes: Routes = [
   { path: 'open-account', component: OpenAccountComponent },
   { path: 'update-account/:accountNumber', component: UpdateAccountComponent },
   { path: 'withdraw-account/:accountNumber', component: WithdrawAccount },
+  { path: 'view-account/:accountNumber', component: ViewAccountComponent },
 ];
 
 @NgModule({

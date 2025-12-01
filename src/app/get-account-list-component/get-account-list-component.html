@@ -13,15 +13,23 @@
       <td>{{ account.accountName }}</td>
       <td>{{ account.accountBalance | currency : 'NGN' : 'symbol' : '1.0-2' }}</td>
       <td>
-        <button (click)="updateAccount(account.accountNumber)" class="btn btn-primary btn-sm">
+        <button (click)="updateAccount(account.accountNumber)"
+         class="btn btn-success btn-sm">
           Deposit
         </button>
         <button
           (click)="withdrawAccount(account.accountNumber)"
-          class="btn btn-danger btn-sm"
+          class="btn btn-primary btn-sm"
           style="margin-left: 10px"
         >
           Withdraw
+        </button>
+         <button
+          (click)="viewAccount(account.accountNumber)"
+          class="btn btn-info btn-sm"
+          style="margin-left: 10px"
+        >
+          View Account
         </button>
         <button
           (click)="deleteAccount(account.accountNumber)"
